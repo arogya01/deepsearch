@@ -16,7 +16,7 @@
     "redis:check": "./check-redis.sh",
     "redis:stop": "docker stop deepsearch-redis",
     "redis:logs": "docker logs -f deepsearch-redis",
-    "redis:cli": "docker exec -it deepsearch-redis redis-cli -a YOUR_REDIS_PASSWORD",
+    "redis:cli": "docker exec -it deepsearch-redis redis-cli --askpass",
     "redis:insight": "open -a RedisInsight",
     "evals:run": "evalite watch"
   },

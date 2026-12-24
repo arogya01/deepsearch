@@ -3,7 +3,6 @@ import { currentUser } from '@clerk/nextjs/server';
 import { getSession, updateSessionMetadata } from '@/server/db/chat-persistence';
 import { getStreamContext } from '@/server/redis/resumable-stream';
 import { UI_MESSAGE_STREAM_HEADERS } from 'ai';
-import { after } from 'next/server';
 
 export const maxDuration = 30;
 

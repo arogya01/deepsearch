@@ -24,7 +24,7 @@ fi
 echo "Starting RedisInsight on http://localhost:5540"
 docker run -d \
   --name $REDISINSIGHT_CONTAINER_NAME \
-  -p 5540:5540 \
+  -p 127.0.0.1:5540:5540 \
   -v redisinsight:/data \
   redis/redisinsight:latest
 
@@ -35,6 +35,6 @@ echo ""
 echo "To connect to your Redis instance:"
 echo "  Host: host.docker.internal"
 echo "  Port: 6379"
-echo "  Password: YOUR_REDIS_PASSWORD"
+echo "  Password: use the password from your local REDIS_URL"
 echo ""
 echo "To stop: docker stop $REDISINSIGHT_CONTAINER_NAME"
